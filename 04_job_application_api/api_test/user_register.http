@@ -1,0 +1,8 @@
+POST http://localhost:8080/register
+content-type: application/json
+
+{
+  "username": "rajh",
+  "email": "rajh@example.com",
+  "password": "rajh123"
+}
